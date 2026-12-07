@@ -6,7 +6,7 @@ Aspiring Software & Web Developer | CSE (IoT) Student | Tech Enthusiast
 
 I'm a third-year B.Tech Computer Science and Engineering (Internet of Things) student at YCCE, Nagpur. I enjoy building creative and practical projects that combine technology, design, and innovation.
 
-* 🌍  I'm based in India
+* 🌍  I'm based in Maharashtra, India
 * ✉️  You can contact me at [kadambarininawe68@gmail.com](mailto:kadambarininawe68@gmail.com)
 * 🧠  I'm currently learning Java, Python, Data Structures & Algorithms, and UI/UX Design.
 * 👥  I'm looking to collaborate on Web Development, AI, and IoT projects.
@@ -23,8 +23,4 @@ I'm a third-year B.Tech Computer Science and Engineering (Internet of Things) st
 
 <b>My GitHub Stats</b>
 
-<a href="http://www.github.com/kadambarininawe"><img src="https://github-readme-stats.vercel.app/api?username=kadambarininawe&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="kadambarininawe's GitHub stats" /></a>
-
 <a href="http://www.github.com/kadambarininawe"><img src="https://github-readme-streak-stats.herokuapp.com/?user=kadambarininawe&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="https://github.com/kadambarininawe" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kadambarininawe&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
